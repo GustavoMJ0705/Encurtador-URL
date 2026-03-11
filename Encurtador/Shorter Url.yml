@@ -1,0 +1,21 @@
+info:
+  name: Shorter Url
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8081/shorten-url
+  body:
+    type: json
+    data: |-
+      {
+          "url": "https://youtube.com"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
